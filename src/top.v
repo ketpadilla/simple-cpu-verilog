@@ -110,7 +110,7 @@ module top (
         .opcode(opcode_from_ir),
         .pc_out(pc_out),
 
-        .mem_write(mem_write),
+    .mem_write(mem_write),
         .ir_load(ir_load),
         .pc_reset(pc_reset),
         .pc_increment(pc_increment),
